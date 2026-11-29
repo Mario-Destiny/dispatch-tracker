@@ -1498,6 +1498,8 @@ html {
 .lp-step strong, .lp-who strong { display: block; color: var(--text); margin-bottom: 6px; }
 .lp-step p, .lp-who p { margin: 0; font-size: 14px; color: var(--text-secondary); line-height: 1.6; }
 .lp-who a { display: inline-block; margin-top: 12px; color: var(--accent); font-weight: 600; text-decoration: none; }
+.lp-thanks { text-align: center; color: var(--text-secondary); font-size: 14px; margin: 0; padding: 0 20px 28px; position: relative; }
+.lp-thanks a { color: var(--accent); font-weight: 600; text-decoration: none; }
 .lp-footer { border-top: 1px solid var(--border); padding: 28px 20px 40px; text-align: center; font-size: 14px; color: var(--text-secondary); }
 .lp-footer nav { display: flex; gap: 20px; justify-content: center; flex-wrap: wrap; margin-bottom: 10px; }
 .lp-footer a { color: var(--text); text-decoration: none; }

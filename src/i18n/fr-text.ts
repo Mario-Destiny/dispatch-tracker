@@ -255,6 +255,7 @@ const fr: Record<string, string> = {
   "Could not load your profile:": "Impossible de charger votre profil :",
   "Sign-in could not be completed. Please try again.": "La connexion n'a pas pu aboutir. Veuillez réessayer.",
   "Signing you in...": "Connexion en cours...",
+  "Grateful to Kjøller for constructive early-stage feedback on Veritrack.": "Merci à Kjøller pour ses retours constructifs sur Veritrack à ses débuts.",
 }
 
 export default fr

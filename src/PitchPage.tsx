@@ -194,6 +194,12 @@ function PitchPage() {
           </div>
         </div>
 
+        {/* A thank-you only: Kjøller is not an investor or partner. */}
+        <p className="lp-thanks">
+          {tx("Grateful to Kjøller for constructive early-stage feedback on Veritrack.")}{' '}
+          <a href="https://kjoller.com/" target="_blank" rel="sponsored noopener noreferrer">kjoller.com</a>
+        </p>
+
         <footer className="lp-footer">
           <nav aria-label={tx("Footer")}>
             <a href={'mailto:' + CONTACT_EMAIL}>{tx("Contact")}</a>
