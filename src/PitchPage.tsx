@@ -197,7 +197,7 @@ function PitchPage() {
         {/* A thank-you only: Kjøller is not an investor or partner. */}
         <p className="lp-thanks">
           {tx("Grateful to Kjøller for constructive early-stage feedback on Veritrack.")}{' '}
-          <a href="https://kjoller.com/" target="_blank" rel="sponsored noopener noreferrer">kjoller.com</a>
+          <a href="https://kjoller.com" target="_blank" rel="noopener">kjoller.com</a>
         </p>
 
         <footer className="lp-footer">
