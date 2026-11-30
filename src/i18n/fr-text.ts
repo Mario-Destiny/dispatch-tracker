@@ -256,6 +256,10 @@ const fr: Record<string, string> = {
   "Sign-in could not be completed. Please try again.": "La connexion n'a pas pu aboutir. Veuillez réessayer.",
   "Signing you in...": "Connexion en cours...",
   "Grateful to Kjøller for constructive early-stage feedback on Veritrack.": "Merci à Kjøller pour ses retours constructifs sur Veritrack à ses débuts.",
+  "For founders": "Pour les fondateurs",
+  "Raising money for your startup?": "Vous levez des fonds pour votre startup ?",
+  "Apply to Kjøller": "Postuler auprès de Kjøller",
+  "Referral link: our founder may earn a commission if Kjøller invests.": "Lien de parrainage : notre fondateur peut toucher une commission si Kjøller investit.",
 }
 
 export default fr

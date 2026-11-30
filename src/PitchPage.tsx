@@ -5,7 +5,7 @@ import AnimatedBackground from './AnimatedBackground'
 import LanguageSwitcher from './i18n/LanguageSwitcher'
 import AppShowcase from './AppShowcase'
 import DeliveryMapDemo from './DeliveryMapDemo'
-import { CONTACT_EMAIL, COMPANY_NAME } from './siteInfo'
+import { CONTACT_EMAIL, COMPANY_NAME, KJOLLER_REFERRAL_URL } from './siteInfo'
 import { PRICING, FREE_PRICE, USD_PRICING } from './pricing'
 import { useTranslation } from 'react-i18next'
 import { tx } from './i18n/text'
@@ -199,6 +199,15 @@ function PitchPage() {
           {tx("Grateful to Kjøller for constructive early-stage feedback on Veritrack.")}{' '}
           <a href="https://kjoller.com" target="_blank" rel="noopener">kjoller.com</a>
         </p>
+
+        <aside className="lp-founders" aria-labelledby="lp-founders-title">
+          <h2 id="lp-founders-title">{tx("For founders")}</h2>
+          <p>{tx("Raising money for your startup?")}</p>
+          <a className="lp-btn lp-btn-ghost" href={KJOLLER_REFERRAL_URL} target="_blank" rel="sponsored noopener">
+            {tx("Apply to Kjøller")}
+          </a>
+          <small>{tx("Referral link: our founder may earn a commission if Kjøller invests.")}</small>
+        </aside>
 
         <footer className="lp-footer">
           <nav aria-label={tx("Footer")}>

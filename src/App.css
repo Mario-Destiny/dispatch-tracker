@@ -1500,6 +1500,10 @@ html {
 .lp-who a { display: inline-block; margin-top: 12px; color: var(--accent); font-weight: 600; text-decoration: none; }
 .lp-thanks { text-align: center; color: var(--text-secondary); font-size: 14px; margin: 0; padding: 0 20px 28px; position: relative; }
 .lp-thanks a { color: var(--accent); font-weight: 600; text-decoration: none; }
+.lp-founders { max-width: 520px; width: calc(100% - 40px); box-sizing: border-box; margin: 0 auto 40px; padding: 20px; text-align: center; border: 1px solid var(--border); border-radius: 14px; background: var(--bg-secondary); }
+.lp-founders h2 { margin: 0 0 6px; font-size: 17px; color: var(--text); }
+.lp-founders p { margin: 0 0 14px; font-size: 14px; color: var(--text-secondary); }
+.lp-founders small { display: block; margin-top: 12px; font-size: 12px; color: var(--text-secondary); line-height: 1.5; }
 .lp-footer { border-top: 1px solid var(--border); padding: 28px 20px 40px; text-align: center; font-size: 14px; color: var(--text-secondary); }
 .lp-footer nav { display: flex; gap: 20px; justify-content: center; flex-wrap: wrap; margin-bottom: 10px; }
 .lp-footer a { color: var(--text); text-decoration: none; }

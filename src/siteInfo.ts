@@ -17,3 +17,4 @@ export const FREE_PLAN_MONTHLY_LIMIT = 0
 
 // Currency used for delivery fees.
 export const CURRENCY = 'NGN' // default when a person's country (and so currency) is not known
+export const KJOLLER_REFERRAL_URL = 'https://kjoller.com/application.asp?ref=RPREF27R3P140578'
